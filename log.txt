@@ -1,0 +1,7 @@
+
+[2025-11-06 08:06:25][WARN] Λείπει πεδίο (price) για file:///C:/Users/Alex/Documents/TGNtask/URLs/apple-watch.html
+[2025-11-06 08:06:25][WARN] Λείπει πεδίο (price) για file:///C:/Users/Alex/Documents/TGNtask/URLs/lenovo-mouse.html
+[2025-11-06 08:06:25][WARN] Λείπει πεδίο (title) για file:///C:/Users/Alex/Documents/TGNtask/URLs/xiaomi-band.html
+[2025-11-06 08:12:29][WARN] Λείπει πεδίο (price) για file:///C:/Users/Alex/Documents/TGNtask/URLs/apple-watch.html
+[2025-11-06 08:12:29][WARN] Λείπει πεδίο (price) για file:///C:/Users/Alex/Documents/TGNtask/URLs/lenovo-mouse.html
+[2025-11-06 08:12:29][WARN] Λείπει πεδίο (title) για file:///C:/Users/Alex/Documents/TGNtask/URLs/xiaomi-band.html
